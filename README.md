@@ -109,7 +109,14 @@ src/
 - Design language based on user-provided mockups.
 - Weather data courtesy of [OpenWeather](https://openweathermap.org/).
 
+
+## WEB Application
+<img width="1193" height="747" alt="Screenshot 2025-11-12 162302" src="https://github.com/user-attachments/assets/8573947c-d68c-4cb1-b877-a4332d12e38a" />
+<img width="1190" height="735" alt="Screenshot 2025-11-12 162309" src="https://github.com/user-attachments/assets/84d79189-6cc8-48b9-b58a-d65c63039b34" />
+<img width="1125" height="695" alt="Screenshot 2025-11-12 162407" src="https://github.com/user-attachments/assets/f8af468b-3dba-4b8e-919f-f6efea64d980" />
+
+
 ---
 
-Happy hacking! 🌈
+
 
